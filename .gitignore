@@ -1,0 +1,19 @@
+# Dados de crianças (LGPD): nunca versionar
+data/*
+!data/raw/
+data/raw/*
+!data/raw/.gitkeep
+reports/
+*.xlsx
+*.xls
+*.csv
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Saídas de ferramentas/verificar.py (contêm dados)
+.verificacao/
